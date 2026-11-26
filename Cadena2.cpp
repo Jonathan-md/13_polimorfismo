@@ -30,10 +30,37 @@ int Cadena::longitud(){
 }
 
 Cadena Cadena::operator+(Cadena& c){
-	Cadena resul(this->texto + c.texto);
+	Cadena resul(this->texto+c.texto);
 	return resul;
 }
 
+bool Cadena::operator==(Cadena& c){
+	return this->texto==c.texto;
+}
+
+bool Cadena::operator!=(Cadena& c){
+	return this->texto!=c.texto;
+}
+
+bool Cadena::operator<(Cadena& c){
+	return this->texto<c.texto;
+}
+
+bool Cadena::operator>(Cadena& c){
+	return this->texto >c.texto;
+} 
+
+bool Cadena::operator<=(Cadena& c){
+	return this->texto <=c.texto;
+}
+
+bool Cadena::operator>=(Cadena& c){
+	return this->texto >=c.texto;
+} 
+
+bool Cadena::operator!(){
+	return this->texto.empty();
+}
 
 int main(){
 	
