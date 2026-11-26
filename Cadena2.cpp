@@ -21,6 +21,20 @@ class Cadena{
 		friend istream& operator>>(istream& is, Cadena c);
 };
 
+Cadena::Cadena(string texto){
+	this->texto=texto;
+}
+
+int Cadena::longitud(){
+	return this->texto.length();
+}
+
+Cadena Cadena::operator+(Cadena& c){
+	Cadena resul(this->texto + c.texto);
+	return resul;
+}
+
+
 int main(){
 	
 	
