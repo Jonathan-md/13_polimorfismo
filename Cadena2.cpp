@@ -68,6 +68,7 @@ char Cadena::operator[](int i){
 
 ostream& operator<<(ostream& os,Cadena c){
 	os<<c.texto;
+	return os;
 }
 
 istream& operator>>(istream& is,Cadena& c){
@@ -76,7 +77,41 @@ istream& operator>>(istream& is,Cadena& c){
 }
 
 int main(){
+	Cadena cad1,cad2,resul;
+	int opc,Sopc,indi;
 	
+	do{
+		cout<<"1. Añadir cadenas"<<endl;
+		cout<<"2. Concatenar cadenas"<<endl;
+		cout<<"3. Comparar cadenas"<<endl;
+		cout<<"4. Verificar si una cadena esta vacia"<<endl;
+		cout<<"5. Acceder un caracter individual"<<endl;
+		cout<<"6. Determinar la longitud"<<endl;
+		cout<<"7. Salir"<<endl<<endl;
+		
+		cout<<"Selecciona una opcion: ";
+		cin>>opc;
+		cin.ignore();
+		
+		switch(opc){
+			case 1:
+				break;
+			case 2:
+				break;
+			case 3:
+				break;
+			case 4:
+				break;
+			case 5:
+				break;
+			case 6:
+				break;
+			case 7:
+				break;
+			default:
+				break;
+		}
+	}while(opc !=7);
 	
 	return 0;
 }
