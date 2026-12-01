@@ -143,10 +143,14 @@ int main(){
 				}
 				break;
 			case 6:
+				cout<<"Longitud de C1: "<<cad1.longitud()<<endl;
+				cout<<"Longitud de C2: "<<cad2.longitud()<<endl;
 				break;
 			case 7:
+				cout<<"Saliendo..."<<endl;
 				break;
 			default:
+				cout<<"Esta opcion no es valida"<<endl;
 				break;
 		}
 	}while(opc !=7);
