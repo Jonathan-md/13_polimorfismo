@@ -81,7 +81,7 @@ int main(){
 	int opc,Sopc,indi;
 	
 	do{
-		cout<<"1. Añadir cadenas"<<endl;
+		cout<<"1. Anadir cadenas"<<endl;
 		cout<<"2. Concatenar cadenas"<<endl;
 		cout<<"3. Comparar cadenas"<<endl;
 		cout<<"4. Verificar si una cadena esta vacia"<<endl;
@@ -95,14 +95,52 @@ int main(){
 		
 		switch(opc){
 			case 1:
+				cout<<"Ingresa la primera cadena: ";
+				cin>>cad1;
+				cout<<"Ingresa la segunda cadena: ";
+				cin>>cad2;
 				break;
 			case 2:
+				resul= cad1+cad2;
+				cout<<"Concatenacion: "<<resul<<endl;
 				break;
 			case 3:
+				cout<<"C1 == C2: "<<boolalpha<<(cad1==cad2)<<endl;
+				cout<<"C1 != C2: "<<(cad1!=cad2)<<endl;
+				cout<<"C1 < C2: "<<(cad1<cad2)<<endl;
+				cout<<"C1 > C2: "<<(cad1>cad2)<<endl;
+				cout<<"C1 <= C2: "<<(cad1<=cad2)<<endl;
+				cout<<"C1 >= C2: "<<(cad1>=cad2)<<endl;
 				break;
 			case 4:
+				cout<<"C1 esta vacia: "<<boolalpha<< !cad1<<endl;
+				cout<<"C2 esta vacia: "<<!cad2<<endl;
 				break;
 			case 5:
+				cout<<"Ingrese la cadena que desea ver el caracter(1 o 2): ";
+				cin>>Sopc;
+				cout<<"Ingrese el indice: ";
+				cin>>indi;
+				
+				if(Sopc==1){
+					if(indi>=0 && indi<cad1.longitud()){
+						cout<<"'"<<cad1[indi]<<"'"<<endl;
+					}
+					else{
+						cout<<"Indice no valido"<<endl;
+					}
+				}
+				else if(Sopc==2){
+					if(indi>=0 && indi<cad2.longitud()){
+						cout<<"'"<<cad2[indi]<<"'"<<endl;
+					}
+					else{
+						cout<<"Indice no valido"<<endl;
+					}
+				}
+				else{
+					cout<<"Cadena no valida"<<endl;
+				}
 				break;
 			case 6:
 				break;
