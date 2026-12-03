@@ -26,6 +26,17 @@ public:
     void dibujar();
 };
 
+class Rectangulo : public Figura {
+private:
+    double base, altura;
+
+public:
+    Rectangulo(double, double);
+    double calcularArea();
+    void mostrarDatos();
+    void dibujar();
+};
+
 int main(){
 	
 	return 0;
