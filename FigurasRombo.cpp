@@ -168,7 +168,83 @@ void Rombo::dibujar(){
     }
 }
 
-int main(){
-	
-	return 0;
+
+
+int main() {
+    float base,altura;
+    float D,d;
+
+    cout<<"\nTRIANGULO 1"<<endl;
+    cout<<"Ingrese la base: ";
+    cin>>base;
+    cout<<"Ingrese la altura: ";
+    cin>>altura;
+    Triangulo t1(base,altura);
+
+    cout<<"\nTRIANGULO 2"<<endl;
+    cout<<"Ingrese la base: ";
+    cin>>base;
+    cout<<"Ingrese la altura: ";
+    cin>>altura;
+    Triangulo t2(base,altura);
+
+    cout<<"\nRECTANGULO 1"<<endl;
+    cout<<"Ingrese la base: ";
+    cin>>base;
+    cout<<"Ingrese la altura: ";
+    cin>>altura;
+    Rectangulo r1(base,altura);
+
+    cout<<"\nRECTANGULO 2"<<endl;
+    cout<<"Ingrese la base: ";
+    cin>>base;
+    cout<<"Ingrese la altura: ";
+    cin>>altura;
+    Rectangulo r2(base,altura);
+
+    cout<<"\nROMBO 1"<<endl;
+    cout<<"Ingrese la diagonal mayor: ";
+    cin>>D;
+    cout<<"Ingrese la diagonal menor: ";
+    cin>>d;
+    Rombo ro1(D,d);
+
+    cout<<"\nROMBO 2"<<endl;
+    cout<<"Ingrese la diagonal mayor: ";
+    cin>>D;
+    cout<<"Ingrese la diagonal menor: ";
+    cin>>d;
+    Rombo ro2(D,d);
+    
+    Figura *figuras[6];
+    figuras[0]=&t1;
+    figuras[1]=&t2;
+    figuras[2]=&r1;
+    figuras[3]=&r2;
+    figuras[4]=&ro1;
+    figuras[5]=&ro2;
+
+    float suma=0;
+    float mayor=figuras[0]->calcularArea();
+
+    Figura *figuraMayor=figuras[0];
+    for(int i=0;i<6;i++){
+        cout<<"\n========================"<<endl;
+        figuras[i]->mostrarDatos();
+        cout<<"\nDibujo:"<<endl;
+        figuras[i]->dibujar();
+        suma=suma+figuras[i]->calcularArea();
+        if(figuras[i]->calcularArea()>mayor){
+            mayor=figuras[i]->calcularArea();
+            figuraMayor=figuras[i];
+        }
+    }
+    cout<<"\n========================"<<endl;
+    cout<<"RESULTADOS GENERALES"<<endl;
+    cout<<"Suma de todas las areas: "<<suma<<endl;
+    cout<<"Figura con mayor area: "<<figuraMayor->getNombre()<<endl;
+    cout<<"Area mayor: "<<mayor<<endl;
+    cout<<"========================"<<endl;
+
+    return 0;
 }
