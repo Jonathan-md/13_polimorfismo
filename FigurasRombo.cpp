@@ -123,6 +123,51 @@ void Rectangulo::dibujar(){
     }
 }
 
+
+Rombo::Rombo(double mayor,double menor): Figura("Rombo"){
+    D=mayor;
+    d=menor;
+}
+
+double Rombo::calcularArea(){
+    return (D*d)/2;
+}
+
+void Rombo::mostrarDatos(){
+    cout<<"Figura: "<<nombre<<endl;
+    cout<<"Diagonal mayor: "<<D<<endl;
+    cout<<"Diagonal menor: "<<d<<endl;
+    cout<<"Area: "<<calcularArea()<<endl;
+}
+
+void Rombo::dibujar(){
+    int n=d/2;
+
+    if(n>5){
+    	n=5;
+	}
+
+    for(int i=1;i<=n;i++) {
+        for(int j=1;j<=n-i; j++){
+            cout<<" ";
+        }
+        for(int j=1;j<=2*i-1;j++){
+            cout<<"*";
+        }
+        cout<<endl;
+    }
+
+    for(int i= n-1; i>=1;i--){
+        for(int j =1;j<=n-i;j++){
+            cout<<" ";
+        }
+        for(int j=1;j<=2*i-1;j++){
+            cout<<"*";
+        }
+        cout<<endl;
+    }
+}
+
 int main(){
 	
 	return 0;
