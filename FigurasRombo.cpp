@@ -15,6 +15,17 @@ public:
     virtual ~Figura();
 };
 
+class Triangulo : public Figura {
+private:
+    double base, altura;
+
+public:
+    Triangulo(double, double);
+    double calcularArea();
+    void mostrarDatos();
+    void dibujar();
+};
+
 int main(){
 	
 	return 0;
