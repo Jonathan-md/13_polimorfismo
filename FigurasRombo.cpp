@@ -37,6 +37,17 @@ public:
     void dibujar();
 };
 
+class Rombo : public Figura {
+private:
+    double D, d;
+
+public:
+    Rombo(double, double);
+    double calcularArea();
+    void mostrarDatos();
+    void dibujar();
+};
+
 int main(){
 	
 	return 0;
