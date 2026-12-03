@@ -87,6 +87,42 @@ void Triangulo::dibujar(){
     }
 }
 
+
+Rectangulo::Rectangulo(double b, double h) :Figura("Rectangulo"){
+    base=b;
+    altura=h;
+}
+
+double Rectangulo::calcularArea(){
+    return base*altura;
+}
+
+void Rectangulo::mostrarDatos(){
+    cout<<"Figura: "<<nombre<<endl;
+    cout<<"Base: "<<base<<endl;
+    cout<<"Altura: "<<altura<<endl;
+    cout<<"Area: "<<calcularArea()<<endl;
+}
+
+void Rectangulo::dibujar(){
+    int b=base;
+    int h=altura;
+
+    if(b>12){
+    	b=12;
+	}
+    if(h > 6){
+    	h=6;
+	}
+
+    for(int i=1;i<=h;i++) {
+        for(int j=1;j<=b;j++) {
+            cout<<"* ";
+        }
+        cout<<endl;
+    }
+}
+
 int main(){
 	
 	return 0;
