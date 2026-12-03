@@ -48,6 +48,15 @@ public:
     void dibujar();
 };
 
+Figura::Figura(string n){
+    nombre = n;
+}
+Figura::~Figura(){
+}
+string Figura::getNombre(){
+    return nombre;
+}
+
 int main(){
 	
 	return 0;
